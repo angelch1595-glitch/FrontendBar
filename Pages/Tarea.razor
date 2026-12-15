@@ -1,10 +1,77 @@
 ﻿@page "/Tarea"
+@using FrontendBar.Models
 @inject HttpClient Http
-<PageTitle>Tarea</PageTitle>
-<h1>Ingresa una Tarea</h1>
-<div>
-    
-</div>
-@code {
 
+<PageTitle>Lista Rápida de Tareas</PageTitle>
+
+<h3>Lista Rápida de Tareas</h3>
+
+<div class="input-group mb-3">
+    <input class="form-control"
+           placeholder="Escribe una tarea..."
+           @bind="nuevaTareaTitulo"
+           @bind:event="oninput" />
+    <button class="btn btn-primary"
+            @onclick="AgregarTarea"
+            disabled="@string.IsNullOrWhiteSpace(nuevaTareaTitulo)">
+        Agregar
+    </button>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(nuevaTareaTitulo))
+{
+    <p class="text-muted"><strong>Vista previa:</strong> @nuevaTareaTitulo</p>
+}
+
+@if (tareas.Count == 0)
+{
+    <div class="alert alert-info">
+        Todavía no tienes tareas. Agrega la primera arriba.
+    </div>
+}
+else
+{
+    <ul class="list-group mt-3">
+        @foreach (var tarea in tareas)
+        {
+            <TaskItem Tarea="@tarea" OnToggle="ActualizarResumen" OnDelete="EliminarTarea"></TaskItem>
+        }
+    </ul>
+    <TaskSummary TotalTasks="@tareas.Count"
+                 CompletedTasks="@tareas.Count(t => t.Completado)"
+                 PendingTasks="@tareas.Count(t => !t.Completado)" />
+}
+
+@code {
+    private string nuevaTareaTitulo = string.Empty;
+    private int siguienteId = 1;
+    private List<TareaItem> tareas = new();
+    private string mensaje = "Todavía no se ha solicitado eliminar la tarea.";
+
+    private void AgregarTarea()
+    {
+        if (string.IsNullOrWhiteSpace(nuevaTareaTitulo))
+            return;
+
+        tareas.Add(new TareaItem
+        {
+            Id = siguienteId++,
+            Descripcion = nuevaTareaTitulo.Trim(),
+            Completado = false
+        });
+
+        nuevaTareaTitulo = string.Empty;
+    }
+
+    private void EliminarTarea(int id)
+    {
+        var tarea = tareas.FirstOrDefault(t => t.Id == id);
+        if (tarea is not null)
+        {
+            tareas.Remove(tarea);
+        }
+    }
+    private void ActualizarResumen(TareaItem tareaActualizada)
+    {
+    }
 }

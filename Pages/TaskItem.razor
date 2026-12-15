@@ -1,0 +1,29 @@
+﻿@using FrontendBar.Models;
+<li>
+    <input type="checkbox" checked="@Tarea.Completado" @onchange="CambiarEstado"/>
+    <span style="@(Tarea.Completado ? "text-decoration: line-through;" : "")">
+        @Tarea.Descripcion
+    </span>
+    <button @onclick="Eliminar">Eliminar</button>
+</li>
+
+@code {
+    [Parameter]
+    public TareaItem Tarea { get; set; } = default!;
+
+    [Parameter]
+    public EventCallback<int> OnDelete { get; set; }
+    [Parameter]
+    public EventCallback<TareaItem> OnToggle { get; set; }
+
+    private async Task CambiarEstado(ChangeEventArgs e)
+    {
+        Tarea.Completado = e.Value is bool isChecked && isChecked;
+        await OnToggle.InvokeAsync(Tarea);
+    }
+
+    private async Task Eliminar()
+    {
+        await OnDelete.InvokeAsync(Tarea.Id);
+    }
+}

@@ -208,9 +208,6 @@ C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_fram
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\Microsoft.DotNet.HotReload.WebAssembly.Browser.cfhr4kfztu.wasm
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.yc6twhq09j.wasm
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.ssymd597ct.pdb
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\dotnet.qvg6l94n4l.js
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\blazor.webassembly.sqtsbfbg9z.js.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\Microsoft.AspNetCore.Authorization.xxc1yudev3.wasm.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\Microsoft.AspNetCore.Components.528v0zo5nb.wasm.gz
@@ -419,9 +416,6 @@ C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_fram
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\Microsoft.DotNet.HotReload.WebAssembly.Browser.cfhr4kfztu.wasm.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.yc6twhq09j.wasm.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.ssymd597ct.pdb.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\dotnet.qvg6l94n4l.js.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\FrontendBar.staticwebassets.runtime.json
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\FrontendBar.staticwebassets.endpoints.json
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\FrontendBar.dll
@@ -1121,10 +1115,6 @@ C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\lf
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\dy29ug3gc9-{0}-tptq2av103-tptq2av103.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\umstxryrtu-{0}-lfu7j35m59-lfu7j35m59.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\fuwrtqc8pf-{0}-cfhr4kfztu-cfhr4kfztu.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\xl77mr11f2-{0}-yc6twhq09j-yc6twhq09j.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\5yousmt8he-{0}-ssymd597ct-ssymd597ct.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\96flpl5oyv-{0}-qvg6l94n4l-qvg6l94n4l.gz
-C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\yajuaejb8i-{0}-is2qt2uq0r-is2qt2uq0r.gz
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\staticwebassets.development.json
@@ -1135,3 +1125,13 @@ C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\FrontendBar.d
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\refint\FrontendBar.dll
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\FrontendBar.pdb
 C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\ref\FrontendBar.dll
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.hdi5ncgypr.wasm
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.5t9mvtbtd0.pdb
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\dotnet.jdg8k7s5qy.js
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.hdi5ncgypr.wasm.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\FrontendBar.5t9mvtbtd0.pdb.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\bin\Debug\net10.0\wwwroot\_framework\dotnet.jdg8k7s5qy.js.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\xl77mr11f2-{0}-hdi5ncgypr-hdi5ncgypr.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\5yousmt8he-{0}-5t9mvtbtd0-5t9mvtbtd0.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\96flpl5oyv-{0}-jdg8k7s5qy-jdg8k7s5qy.gz
+C:\Users\ANRCHM\OneDrive\FrontendBar\FrontendBar\obj\Debug\net10.0\compressed\yajuaejb8i-{0}-1d44ebot24-1d44ebot24.gz

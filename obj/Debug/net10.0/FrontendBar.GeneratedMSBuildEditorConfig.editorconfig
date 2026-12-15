@@ -45,8 +45,24 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/PruebaEventos.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJ1ZWJhRXZlbnRvcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/Tarea.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGFyZWEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/TareaItemComponente.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGFyZWFJdGVtQ29tcG9uZW50ZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/TaskItem.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGFza0l0ZW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/TaskSummary.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGFza1N1bW1hcnkucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/ANRCHM/OneDrive/FrontendBar/FrontendBar/Pages/Weather.razor]

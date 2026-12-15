@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "FrontendBar",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-IRfEitDZPJ4bCsebkHBrCMDG+hHN3o0b1zcVAUpkSDE=",
+    "hash": "sha256-qPvg+TL7bgMdB6QzkpZfULLXxl/i1YSsuURy+UF7/nY=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.bbiwzaak48.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "FrontendBar.wasm",
-        "name": "FrontendBar.yc6twhq09j.wasm",
-        "hash": "sha256-cmn6Ke0vVlQ81NFFHyOnOfUJJVNCq3dl8rmMO6QY2so=",
+        "name": "FrontendBar.hdi5ncgypr.wasm",
+        "hash": "sha256-RZMrYQjD28xqPdICONss5HJo9rn9aWmzUS1Fj72xGVw=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "FrontendBar.pdb",
-        "name": "FrontendBar.ssymd597ct.pdb",
-        "hash": "sha256-VPUxivMg6Wz1j1ILZsVgCyqYeWjU+aUo/YtKXyPImCc=",
+        "name": "FrontendBar.5t9mvtbtd0.pdb",
+        "hash": "sha256-1yFhQKhs0YOuhBbJ66z5UbFgEj5BzYQpBkMEpdozLa8=",
         "cache": "force-cache"
       }
     ],
